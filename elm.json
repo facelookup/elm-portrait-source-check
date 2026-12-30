@@ -1,0 +1,15 @@
+{
+    "type": "package",
+    "name": "facelookup/elm-portrait-source-check",
+    "summary": "Validate public visual-search URLs and audit portrait search result states",
+    "license": "MIT",
+    "version": "1.0.0",
+    "exposed-modules": [
+        "PortraitSourceCheck"
+    ],
+    "elm-version": "0.19.0 <= v < 0.20.0",
+    "dependencies": {
+        "elm/core": "1.0.0 <= v < 2.0.0"
+    },
+    "test-dependencies": {}
+}
